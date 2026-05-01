@@ -9,10 +9,11 @@ bin/
 *.iml
 
 # VS Code
-.vscode
 
 # Maven
 target/
 
 # OS
 .DS_Store
+config.bat
+node_modules
